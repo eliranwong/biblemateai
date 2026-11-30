@@ -24,12 +24,12 @@
 * 示例：morphology:::John 3:16
 
 ## 关键字 - chapter
-* 获取圣经全章经文
+* 获取圣经整章经文
 * 语法：chapter:::{bible}*:::{chapter_reference[s]}
 * 示例：chapter:::John 3, chapter:::KJV:::John 3
 
 ## 关键字 - comparechapter
-* 对比圣经全章经文
+* 对比圣经整章经文
 * 语法：comparechapter:::{bibles}*:::{chapter_reference[s]}
 * 示例：comparechapter:::KJV,CUV:::John 3
 

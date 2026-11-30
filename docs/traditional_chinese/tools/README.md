@@ -7,7 +7,7 @@
 | 聖經廣播 | `podcast` | [聖經廣播](tool_podcast.md) |
 | 聖經語音 | `audio` | [聖經語音](tool_audio.md) |
 | 書卷分析 | `analysis` | [書卷分析](tool_analysis.md) |
-| 全章摘要 | `summary` | [全章摘要](tool_summary.md) |
+| 整章摘要 | `summary` | [整章摘要](tool_summary.md) |
 | 聖經註釋 | `commentary` | [聖經註釋](tool_commentary.md) |
 | 經文串珠 | `xrefs` | [經文串珠](tool_xrefs.md) |
 | 經文寶庫 | `treasury` | [經文寶庫](tool_treasury.md) |
@@ -17,7 +17,7 @@
 | 聖經時序 | `chronology` | [聖經時序](tool_chronology.md) |
 | 參考書籍 | `books` | [參考書籍](tool_books.md) |
 | 形態學分析 | `morphology` | [形態學分析](tool_morphology.md) |
-| 全章索引 | `chapterindexes` | [全章索引](tool_chapter_indexes.md) |
+| 整章索引 | `chapterindexes` | [整章索引](tool_chapter_indexes.md) |
 | 整章譯本對照 | `comparechapter` | [整章譯本對照](tool_compare_chapter.md) |
 | 多工具工作區 | `multitool` | [多工具工作區](tool_multi_tool.md) |
 | 單節索引 | `indexes` | [單節索引](tool_indexes.md) |

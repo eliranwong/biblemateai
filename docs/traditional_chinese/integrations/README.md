@@ -19,7 +19,7 @@
 |---|---|
 | [三點選單](three_dot_menu.md) | 書卷／篇章／經節選擇器旁的選單 |
 | [經節編號選單](verse_menu.md) | 點選經節號碼（或按右鍵）彈出的選單 |
-| [全章工具選單](chapter_menu.md) | 篇章層級資源 |
+| [整章工具選單](chapter_menu.md) | 篇章層級資源 |
 | [書卷工具選單](book_menu.md) | 書卷層級資源 |
 | [聖經選擇器](bible_selectors.md) | 版本、書卷、篇章與經節下拉選單 |
 

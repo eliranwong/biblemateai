@@ -28,7 +28,7 @@
 | 项目 | 描述 |
 |---|---|
 | 🧩 **书卷工具**（Book Tools） | 开启所选书卷的[书卷工具菜单](book_menu.md) |
-| 🧩 **全章工具**（Chapter Tools） | 开启所选章的[全章工具菜单](chapter_menu.md) |
+| 🧩 **整章工具**（Chapter Tools） | 开启所选章的[整章工具菜单](chapter_menu.md) |
 | 🧩 **单节工具**（Verse Tools） | 开启所选经文节数的[单节菜单](verse_menu.md) |
 
 （原文圣经中这些项目会以 💡 图标显示。）
@@ -37,7 +37,7 @@
 | 项目 | 描述 |
 |---|---|
 | 📝 **书卷笔记**（Book Note） | 开启整卷书的笔记 |
-| 📝 **全章笔记**（Chapter Note） | 开启该章的笔记 |
+| 📝 **整章笔记**（Chapter Note） | 开启该章的笔记 |
 | 📝 **经文笔记**（Verse Note） | 开启该节经文的笔记 |
 
 参见 [Google Drive 笔记](google_drive_notes.md)。

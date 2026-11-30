@@ -7,7 +7,7 @@
 | 圣经广播 | `podcast` | [圣经广播](tool_podcast.md) |
 | 圣经语音 | `audio` | [圣经语音](tool_audio.md) |
 | 书卷分析 | `analysis` | [书卷分析](tool_analysis.md) |
-| 全章摘要 | `summary` | [全章摘要](tool_summary.md) |
+| 整章摘要 | `summary` | [整章摘要](tool_summary.md) |
 | 圣经注释 | `commentary` | [圣经注释](tool_commentary.md) |
 | 经文串珠 | `xrefs` | [经文串珠](tool_xrefs.md) |
 | 经文宝库 | `treasury` | [经文宝库](tool_treasury.md) |
@@ -17,7 +17,7 @@
 | 圣经时序 | `chronology` | [圣经时序](tool_chronology.md) |
 | 参考书籍 | `books` | [参考书籍](tool_books.md) |
 | 形态学分析 | `morphology` | [形态学分析](tool_morphology.md) |
-| 全章索引 | `chapterindexes` | [全章索引](tool_chapter_indexes.md) |
+| 整章索引 | `chapterindexes` | [整章索引](tool_chapter_indexes.md) |
 | 整章译本对照 | `comparechapter` | [整章译本对照](tool_compare_chapter.md) |
 | 多工具工作区 | `multitool` | [多工具工作区](tool_multi_tool.md) |
 | 单节索引 | `indexes` | [单节索引](tool_indexes.md) |

@@ -7,7 +7,7 @@ BibleMate AI Web 的完整文档 —— 一款由 AI 驱动的圣经研读 Web �
 概览请参阅[主 README](../../README.md)。
 
 > [!IMPORTANT]
-> 本项目的一个显著优势是**研经资源的深度整合**：从任何经文、全章或书卷出发，只需一次点击即可前往圣经、原文文本、原文词典、形态学分析、圣经注释、经文串珠、地图、索引、笔记、语音以及 AI。请先参阅[资源整合](integrations/README.md)。
+> 本项目的一个显著优势是**研经资源的深度整合**：从任何经文、整章或书卷出发，只需一次点击即可前往圣经、原文文本、原文词典、形态学分析、圣经注释、经文串珠、地图、索引、笔记、语音以及 AI。请先参阅[资源整合](integrations/README.md)。
 
 ## 从何开始
 
@@ -33,17 +33,17 @@ BibleMate AI Web 的完整文档 —— 一款由 AI 驱动的圣经研读 Web �
 [译本](bibles/bible_translations.md) · [ORB](bibles/original_reader.md) · [OIB](bibles/original_interlinear.md) · [OPB](bibles/original_parallel.md) · [ODB](bibles/original_discourse.md) · [OLB](bibles/original_linguistic.md)
 
 ### [资源整合](integrations/README.md)
-[三点菜单](integrations/three_dot_menu.md) · [经节编号菜单](integrations/verse_menu.md) · [全章](integrations/chapter_menu.md)与[书卷](integrations/book_menu.md)菜单 · [圣经选择器](integrations/bible_selectors.md) · [经文链接](integrations/text_links.md) · [单词提示与语音](integrations/word_tooltips.md) · [笔记标记](integrations/note_indicators.md) · [资源地图](integrations/resource_map.md) · [原文圣经](integrations/original_language_bibles.md) · [同步窗口](integrations/synchronised_windows.md) · [自定义资源](integrations/custom_resources.md) · [快速搜索](integrations/quick_search_integration.md) · [Google Drive 笔记](integrations/google_drive_notes.md) · [REST API](integrations/rest_api.md) · [API 客户端 (CLI)](integrations/api_client_cli.md) · [AI 供应商](integrations/ai_providers.md) · [BibleMate CLI 与 MCP](integrations/biblemate_cli_mcp.md) · [分享与深度链接](integrations/sharing_deep_links.md)
+[三点菜单](integrations/three_dot_menu.md) · [经节编号菜单](integrations/verse_menu.md) · [整章](integrations/chapter_menu.md)与[书卷](integrations/book_menu.md)菜单 · [圣经选择器](integrations/bible_selectors.md) · [经文链接](integrations/text_links.md) · [单词提示与语音](integrations/word_tooltips.md) · [笔记标记](integrations/note_indicators.md) · [资源地图](integrations/resource_map.md) · [原文圣经](integrations/original_language_bibles.md) · [同步窗口](integrations/synchronised_windows.md) · [自定义资源](integrations/custom_resources.md) · [快速搜索](integrations/quick_search_integration.md) · [Google Drive 笔记](integrations/google_drive_notes.md) · [REST API](integrations/rest_api.md) · [API 客户端 (CLI)](integrations/api_client_cli.md) · [AI 供应商](integrations/ai_providers.md) · [BibleMate CLI 与 MCP](integrations/biblemate_cli_mcp.md) · [分享与深度链接](integrations/sharing_deep_links.md)
 
 ### [AI 功能](ai_features/README.md)
-[对话模式](ai_features/chat_mode.md) · [伙伴模式](ai_features/partner_mode.md) · [代理模式](ai_features/agent_mode.md) · [优化指示](ai_features/prompt_engineering.md) · [代理选项](ai_features/chat_agent_option.md) · [选择工具](ai_features/chat_tool_selection.md) · [审查](ai_features/chat_review.md) · [导出与编辑](ai_features/export_edit_responses.md) · [问 BibleMate](ai_features/ask_biblemate.md) · [AI 注释](ai_features/ai_commentary.md) · [书卷分析](ai_features/book_analysis.md) · [全章摘要](ai_features/chapter_summary.md) · [语义搜索](ai_features/semantic_search.md) · [后端服务](ai_features/ai_backends.md) · [使用限制](ai_features/usage_limits.md)
+[对话模式](ai_features/chat_mode.md) · [伙伴模式](ai_features/partner_mode.md) · [代理模式](ai_features/agent_mode.md) · [优化指示](ai_features/prompt_engineering.md) · [代理选项](ai_features/chat_agent_option.md) · [选择工具](ai_features/chat_tool_selection.md) · [审查](ai_features/chat_review.md) · [导出与编辑](ai_features/export_edit_responses.md) · [问 BibleMate](ai_features/ask_biblemate.md) · [AI 注释](ai_features/ai_commentary.md) · [书卷分析](ai_features/book_analysis.md) · [整章摘要](ai_features/chapter_summary.md) · [语义搜索](ai_features/semantic_search.md) · [后端服务](ai_features/ai_backends.md) · [使用限制](ai_features/usage_limits.md)
 
 ### [研经工具](tools/README.md)
 
 - [书卷分析](tools/tool_analysis.md)
 - [圣经语音播放器](tools/tool_audio.md)
 - [参考书籍](tools/tool_books.md)
-- [全章索引](tools/tool_chapter_indexes.md)
+- [整章索引](tools/tool_chapter_indexes.md)
 - [整章译本对照](tools/tool_compare_chapter.md)
 - [圣经时序](tools/tool_chronology.md)
 - [圣经注释](tools/tool_commentary.md)
@@ -54,7 +54,7 @@ BibleMate AI Web 的完整文档 —— 一款由 AI 驱动的圣经研读 Web �
 - [平行经文](tools/tool_parallels.md)
 - [圣经广播](tools/tool_podcast.md)
 - [圣经应许](tools/tool_promises.md)
-- [全章摘要](tools/tool_summary.md)
+- [整章摘要](tools/tool_summary.md)
 - [圣经时间轴](tools/tool_timelines.md)
 - [经文宝库](tools/tool_treasury.md)
 - [经文串珠](tools/tool_xrefs.md)

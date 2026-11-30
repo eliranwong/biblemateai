@@ -28,7 +28,7 @@
 | 項目 | 描述 |
 |---|---|
 | 🧩 **書卷工具**（Book Tools） | 開啟所選書卷的[書卷工具選單](book_menu.md) |
-| 🧩 **全章工具**（Chapter Tools） | 開啟所選章的[全章工具選單](chapter_menu.md) |
+| 🧩 **整章工具**（Chapter Tools） | 開啟所選章的[整章工具選單](chapter_menu.md) |
 | 🧩 **單節工具**（Verse Tools） | 開啟所選經文節數的[單節選單](verse_menu.md) |
 
 （原文聖經中這些項目會以 💡 圖示顯示。）
@@ -37,7 +37,7 @@
 | 項目 | 描述 |
 |---|---|
 | 📝 **書卷筆記**（Book Note） | 開啟整卷書的筆記 |
-| 📝 **全章筆記**（Chapter Note） | 開啟該章的筆記 |
+| 📝 **整章筆記**（Chapter Note） | 開啟該章的筆記 |
 | 📝 **經文筆記**（Verse Note） | 開啟該節經文的筆記 |
 
 參見 [Google Drive 筆記](google_drive_notes.md)。

@@ -5,7 +5,7 @@
 | 項目 | 開啟內容 |
 |---|---|
 | 書卷分析 | 書卷的 AI 分析（[指南](../tools/tool_analysis.md)） |
-| 全章摘要 | 篇章的 AI 摘要（[指南](../tools/tool_summary.md)） |
+| 整章摘要 | 篇章的 AI 摘要（[指南](../tools/tool_summary.md)） |
 | AI 註釋 | 目前經文段落的 AI 註釋（[指南](../tools/tool_commentary.md)） |
 | 對話模式 | 對話頁面 |
 | 夥伴模式 | 互動式研經夥伴 |

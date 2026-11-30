@@ -7,7 +7,7 @@
 | 项目 | 描述 |
 |---|---|
 | 📋 **复制**（Copy） | 将经文以 `[Reference] text` 格式（移除标签）复制到剪贴板 |
-| 🔊 **圣经语音**（Bible Audio） | 播放与你的圣经同步的全章语音（[圣经语音](../tools/tool_audio.md)） |
+| 🔊 **圣经语音**（Bible Audio） | 播放与你的圣经同步的整章语音（[圣经语音](../tools/tool_audio.md)） |
 | 🔗 **经文串珠**（Cross-references） | 该节经文的相关经文段落（[经文串珠](../tools/tool_xrefs.md)） |
 | 🏦 **经文宝库**（Treasury） | 经文宝库（Treasury of Scripture Knowledge）词条（[经文宝库](../tools/tool_treasury.md)） |
 | 🧠 **AI 注释**（AI Commentary） | AI 编写的注释（按界面语言提供 AIC/AICTC/AICSC）（[指南](../ai_features/ai_commentary.md)） |

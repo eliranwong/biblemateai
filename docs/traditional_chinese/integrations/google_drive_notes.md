@@ -10,7 +10,7 @@
 
 ## 筆記顯示位置
 
-- [三點選單](three_dot_menu.md)、[經節選單](verse_menu.md)、[全章選單](chapter_menu.md)與[書卷選單](book_menu.md)中的 📝 項目。
+- [三點選單](three_dot_menu.md)、[經節選單](verse_menu.md)、[整章選單](chapter_menu.md)與[書卷選單](book_menu.md)中的 📝 項目。
 - 經節編號旁的[筆記標記](note_indicators.md)。
 - 若未設定 Google，經節選單會提供加入至[筆記本](../tools/tool_notepad.md)的 `Add Note` 選項。
 

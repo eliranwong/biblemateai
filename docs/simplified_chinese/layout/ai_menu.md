@@ -5,7 +5,7 @@
 | 项目 | 打开内容 |
 |---|---|
 | 书卷分析 | 书卷的 AI 分析（[指南](../tools/tool_analysis.md)） |
-| 全章摘要 | 篇章的 AI 摘要（[指南](../tools/tool_summary.md)） |
+| 整章摘要 | 篇章的 AI 摘要（[指南](../tools/tool_summary.md)） |
 | AI 注释 | 当前经文段落的 AI 注释（[指南](../tools/tool_commentary.md)） |
 | 对话模式 | 对话页面 |
 | 伙伴模式 | 互动式研经伙伴 |

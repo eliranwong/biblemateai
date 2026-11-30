@@ -7,7 +7,7 @@
 | 項目 | 描述 |
 |---|---|
 | 📋 **複製**（Copy） | 將經文以 `[Reference] text` 格式（移除標籤）複製到剪貼簿 |
-| 🔊 **聖經語音**（Bible Audio） | 播放與你的聖經同步的全章語音（[聖經語音](../tools/tool_audio.md)） |
+| 🔊 **聖經語音**（Bible Audio） | 播放與你的聖經同步的整章語音（[聖經語音](../tools/tool_audio.md)） |
 | 🔗 **經文串珠**（Cross-references） | 該節經文的相關經文段落（[經文串珠](../tools/tool_xrefs.md)） |
 | 🏦 **經文寶庫**（Treasury） | 經文寶庫（Treasury of Scripture Knowledge）條目（[經文寶庫](../tools/tool_treasury.md)） |
 | 🧠 **AI 註釋**（AI Commentary） | AI 撰寫的註釋（依介面語言提供 AIC/AICTC/AICSC）（[指南](../ai_features/ai_commentary.md)） |

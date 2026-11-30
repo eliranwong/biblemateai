@@ -13,10 +13,10 @@
 | 原文詞典 | 點擊單詞 | 搜索 | [原文詞典](../search/search_lexicons.md) |
 | 聖經字典、百科全書 | – | 搜索 | [聖經字典](../search/search_dictionaries.md)、[百科全書](../search/search_encyclopedias.md) |
 | 主題、人物、關係、名字 | – | 搜索 | [搜索指南](../layout/search_window.md) |
-| 地點與地圖 | 全章 🗺️ | 搜索 | [地圖](../search/search_bible_maps.md) |
+| 地點與地圖 | 整章 🗺️ | 搜索 | [地圖](../search/search_bible_maps.md) |
 | 聖經應許、平行經文 | – | 工具、搜索 | [應許](../tools/tool_promises.md)、[平行經文](../tools/tool_parallels.md) |
 | 聖經時間軸、聖經時序 | 書卷 ⏳ | 工具 | [時間軸](../tools/tool_timelines.md)、[時序](../tools/tool_chronology.md) |
-| 資源索引 | 📑 | 工具 | [單節索引](../tools/tool_indexes.md)、[全章索引](../tools/tool_chapter_indexes.md) |
+| 資源索引 | 📑 | 工具 | [單節索引](../tools/tool_indexes.md)、[整章索引](../tools/tool_chapter_indexes.md) |
 | 參考書籍 | – | 工具 | [參考書籍](../tools/tool_books.md) |
 | 聖經語音、聖經廣播 | 🔊 📡 | 工具 | [聖經語音](../tools/tool_audio.md)、[聖經廣播](../tools/tool_podcast.md) |
 | 筆記、筆記本 | 📝 | 工具 | [筆記](../tools/tool_notes.md)、[筆記本](../tools/tool_notepad.md) |

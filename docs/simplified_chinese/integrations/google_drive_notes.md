@@ -10,7 +10,7 @@
 
 ## 笔记显示位置
 
-- [三点菜单](three_dot_menu.md)、[经节菜单](verse_menu.md)、[全章菜单](chapter_menu.md)与[书卷菜单](book_menu.md)中的 📝 项目。
+- [三点菜单](three_dot_menu.md)、[经节菜单](verse_menu.md)、[整章菜单](chapter_menu.md)与[书卷菜单](book_menu.md)中的 📝 项目。
 - 经节编号旁的[笔记标记](note_indicators.md)。
 - 若未配置 Google，经节菜单会提供添加至[笔记本](../tools/tool_notepad.md)的 `Add Note` 选项。
 

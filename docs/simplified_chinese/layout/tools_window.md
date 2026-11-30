@@ -13,7 +13,7 @@
 | 圣经广播 | [圣经广播](../tools/tool_podcast.md) |
 | 圣经语音 | [圣经语音](../tools/tool_audio.md) |
 | 书卷分析 | [书卷分析](../tools/tool_analysis.md) |
-| 全章摘要 | [全章摘要](../tools/tool_summary.md) |
+| 整章摘要 | [整章摘要](../tools/tool_summary.md) |
 | 圣经注释 | [圣经注释](../tools/tool_commentary.md) |
 | 经文串珠 | [经文串珠](../tools/tool_xrefs.md) |
 | 经文宝库 | [经文宝库](../tools/tool_treasury.md) |
@@ -23,7 +23,7 @@
 | 圣经时序 | [圣经时序](../tools/tool_chronology.md) |
 | 参考书籍 | [参考书籍](../tools/tool_books.md) |
 | 形态学分析 | [形态学分析](../tools/tool_morphology.md) |
-| 全章索引 | [全章索引](../tools/tool_chapter_indexes.md) |
+| 整章索引 | [整章索引](../tools/tool_chapter_indexes.md) |
 | 单节索引 | [单节索引](../tools/tool_indexes.md) |
 | 圣经笔记* | [圣经笔记](../tools/tool_notes.md) |
 | 笔记本 | [笔记本](../tools/tool_notepad.md) |

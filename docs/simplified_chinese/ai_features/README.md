@@ -28,7 +28,7 @@ BibleMate AI Web 中的所有 AI 功能。对话、伙伴、代理以及生成�
 | [问 BibleMate](ask_biblemate.md) | 从右键菜单将经文或章节发送至对话模式 |
 | [AI 注释](ai_commentary.md) | AI 撰写的逐节注释（AIC） |
 | [书卷分析](book_analysis.md) | 每卷圣经书卷的 AI 分析 |
-| [全章摘要](chapter_summary.md) | 每章圣经的 AI 摘要 |
+| [整章摘要](chapter_summary.md) | 每章圣经的 AI 摘要 |
 
 ## 按含义搜索
 

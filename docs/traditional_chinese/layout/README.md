@@ -13,7 +13,7 @@ BibleMate AI Web 的畫面組織結構與控制方式。
 | [平行聖經](parallel_bibles.md) | 在第一本聖經旁開啟第二本聖經 |
 | [工具](tools_window.md) | 工具選單與工具視窗 |
 | [搜索](search_window.md) | 搜索選單 |
-| [AI 選單](ai_menu.md) | 書卷分析、全章摘要、AI 註釋、對話模式、夥伴模式、代理模式 |
+| [AI 選單](ai_menu.md) | 書卷分析、整章摘要、AI 註釋、對話模式、夥伴模式、代理模式 |
 | [快速搜索](quick_search.md) | 頁頂標題列中的搜索框 |
 | [同步](sync.md) | 讓聖經與工具視窗保持在同一篇章 |
 | [右鍵選單](context_menus.md) | 書卷、篇章與經文的右鍵操作 |

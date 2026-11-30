@@ -24,12 +24,12 @@
 * 範例：morphology:::John 3:16
 
 ## 關鍵字 - chapter
-* 獲取聖經全章經文
+* 獲取聖經整章經文
 * 語法：chapter:::{bible}*:::{chapter_reference[s]}
 * 範例：chapter:::John 3, chapter:::KJV:::John 3
 
 ## 關鍵字 - comparechapter
-* 對比聖經全章經文
+* 對比聖經整章經文
 * 語法：comparechapter:::{bibles}*:::{chapter_reference[s]}
 * 範例：comparechapter:::KJV,CUV:::John 3
 
