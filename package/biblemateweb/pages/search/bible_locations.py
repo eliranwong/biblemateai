@@ -139,17 +139,6 @@ def search_bible_locations(gui=None, q='', **_):
 
     last_entry = q
 
-    def cr(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        b = cr_books.get(b, b)
-        gui.change_area_1_bible_chapter(None, b, c, v)
-
-    def bcv(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        gui.change_area_1_bible_chapter(None, b, c, v)
-    
     def website(event):
         url, *_ = event.args
         ui.navigate.to(url, new_tab=True)
@@ -161,8 +150,6 @@ def search_bible_locations(gui=None, q='', **_):
         gui.select_next_area2_tab()
         gui.load_area_2_content(title='Maps', sync=False)
 
-    ui.on('bcv', bcv)
-    ui.on('cr', cr)
     ui.on('website', website)
     ui.on('open_map', open_map)
 

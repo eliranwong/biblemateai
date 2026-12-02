@@ -76,19 +76,6 @@ def bible_books(gui=None, q="", **_):
         if panel is not None:
             panel.classes(add="book-fill")
 
-    def bcv(event):
-        if not gui:
-            return
-        book, chapter, verse, *_ = event.args
-        gui.change_area_1_bible_chapter(None, book, chapter, verse)
-
-    def cr(event):
-        if not gui:
-            return
-        book, chapter, verse, *_ = event.args
-        book = cr_books.get(book, book)
-        gui.change_area_1_bible_chapter(None, book, chapter, verse)
-
     def website(event):
         url, *_ = event.args
         if url:
@@ -118,8 +105,6 @@ def bible_books(gui=None, q="", **_):
         gui.select_empty_area2_tab()
         gui.load_area_2_content(title="Parallels")
 
-    ui.on("bcv", bcv)
-    ui.on("cr", cr)
     ui.on("website", website)
     for event_name in ("bdbid", "bdbeid", "bdagid", "halotid", "chalotid", "lsjid"):
         ui.on(event_name, lex)

@@ -3,6 +3,7 @@ from nicegui import app, ui
 from functools import partial
 
 from biblemateweb import config, BIBLEMATEWEB_APP_DIR, HIGHLIGHT_PALETTE, getBibleVersionList, get_comparison_bibles, get_translation, html_to_plain_text
+from biblemateweb.data.cr_books import cr_books
 
 from biblemateweb.pages.ai.chat import ai_chat
 from biblemateweb.pages.ai.partner import ai_partner
@@ -207,6 +208,46 @@ class BibleMateWeb:
         ''')
         ui.add_head_html(BIBLE_JS) # for active verse scrolling
         ui.add_head_html(get_original_js(app.storage.user['dark_mode'])) # for interactive highlighting
+        ui.add_head_html('''
+        <script>
+        (function() {
+            if (!window.__bmAreaTrackerInstalled) {
+                window.__bmAreaTrackerInstalled = true;
+                const updateArea = (e) => {
+                    const el = e.target && e.target.closest ? e.target.closest('[data-bm-area]') : null;
+                    if (el) {
+                        window.__bmLastClickArea = Number(el.getAttribute('data-bm-area'));
+                    }
+                };
+                document.addEventListener('pointerdown', updateArea, true);
+                document.addEventListener('click', updateArea, true);
+            }
+            function wrapEmit() {
+                if (typeof window.emitEvent !== 'function' || window.emitEvent.__bmWrapped) return false;
+                const orig = window.emitEvent;
+                window.emitEvent = function(name, args) {
+                    if ((name === 'bcv' || name === 'cr') && Array.isArray(args)) {
+                        const ev = window.event;
+                        const target = ev && ev.target && ev.target.closest ? ev.target : null;
+                        const areaEl = target ? target.closest('[data-bm-area]') : null;
+                        const area = areaEl ? Number(areaEl.getAttribute('data-bm-area')) : (window.__bmLastClickArea || null);
+                        if (area) {
+                            return orig.call(this, name, [args[0], args[1], args[2], area]);
+                        }
+                    }
+                    return orig.apply(this, arguments);
+                };
+                window.emitEvent.__bmWrapped = true;
+                return true;
+            }
+            if (!wrapEmit()) {
+                document.addEventListener('DOMContentLoaded', wrapEmit);
+            }
+        })();
+        </script>
+        ''')
+        ui.on('bcv', lambda e: self._handle_bcv_event(e, is_cr=False))
+        ui.on('cr', lambda e: self._handle_bcv_event(e, is_cr=True))
 
         # Create self.splitter
         self.splitter = ui.splitter(value=100, horizontal=self.is_portrait).classes('w-full').style('height: 100vh')
@@ -216,7 +257,7 @@ class BibleMateWeb:
             previous_tabs1 = sorted([i for i in app.storage.user.keys() if i.startswith("tab1_")])
             default_number_of_tabs1 = app.storage.user.get("default_number_of_tabs1", 3)
 
-            self.area1_wrapper = ui.column().classes('w-full h-full !gap-0')
+            self.area1_wrapper = ui.column().classes('w-full h-full !gap-0').props('data-bm-area="1"')
             with self.area1_wrapper:
                 self.area1_tabs = ui.tabs(on_change=self.on_area1_tab_change).classes('w-full')
                 self.area1_tabs.bind_visibility_from(app.storage.user, 'show_tabs')
@@ -277,7 +318,7 @@ class BibleMateWeb:
             previous_tabs2 = sorted([i for i in app.storage.user.keys() if i.startswith("tab2_")])
             default_number_of_tabs2 = app.storage.user.get("default_number_of_tabs2", 3)
 
-            self.area2_wrapper = ui.column().classes('w-full h-full !gap-0')
+            self.area2_wrapper = ui.column().classes('w-full h-full !gap-0').props('data-bm-area="2"')
             with self.area2_wrapper:
                 self.area2_tabs = ui.tabs().classes('w-full')
                 self.area2_tabs.bind_visibility_from(app.storage.user, 'show_tabs')
@@ -1176,6 +1217,38 @@ class BibleMateWeb:
         self.update_active_area2_tab_records(v=verse)
         app.storage.user['tool_verse_number'] = verse
 
+    def _handle_bcv_event(self, event, is_cr=False):
+        if not event.args:
+            return
+        b, c, v, *rest = event.args
+        if is_cr:
+            b = cr_books.get(b, b)
+        source_area = rest[0] if rest else None
+
+        if source_area == 2:
+            active_tab2 = self.get_active_area2_tab()
+            args2 = app.storage.user.get(active_tab2, {})
+            title2 = args2.get("title", "") if isinstance(args2, dict) else ""
+            if self.is_tool(title2):
+                self.change_area_1_bible_chapter(None, b, c, v)
+            elif app.storage.user.get("sync"):
+                self.change_area_2_bible_chapter(None, b, c, v)
+            else:
+                self.change_area_1_bible_chapter(None, b, c, v)
+        elif source_area == 1:
+            if app.storage.user.get("sync"):
+                self.change_area_1_bible_chapter(None, b, c, v)
+            else:
+                active_tab1 = self.get_active_area1_tab()
+                args1 = app.storage.user.get(active_tab1, {})
+                title1 = args1.get("title", "") if isinstance(args1, dict) else ""
+                if self.is_tool(title1):
+                    self.change_area_1_bible_chapter(None, b, c, v)
+                else:
+                    self.change_area_2_bible_chapter(None, b, c, v)
+        else:
+            self.change_area_1_bible_chapter(None, b, c, v)
+
     def change_area_1_bible_chapter(self, version=None, book=1, chapter=1, verse=1, sync_area2=True):
         if version is None:
             version = self.get_area_1_bible_text()
@@ -1208,7 +1281,7 @@ class BibleMateWeb:
                     if cb:
                         cb(book, chapter, verse)
             elif args.get("b") != book or args.get("c") != chapter:
-                if not self.is_tool(title2):
+                if title2 and not self.is_tool(title2):
                     self.change_area_2_bible_chapter(args.get("bt"), book, chapter, verse)
                 elif title2.lower() in self.CHAPTER_SYNC_TOOLS:
                     self.load_area_2_content(title=title2, sync=True, update_url=False)

@@ -20,13 +20,6 @@ def fetch_summary(b, c, lang="eng"):
 
 def chapter_summary(gui=None, b=1, c=1, v=1, area=2, **_):
 
-    # handle bcv events
-    def bcv(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        gui.change_area_1_bible_chapter(None, b, c, v)
-    ui.on('bcv', bcv)
-
     # Bible Selection menu
     bible_selector = BibleSelector(version_options=["KJV"])
     def additional_items():

@@ -121,23 +121,10 @@ def search_bible_encyclopedias(gui=None, q='', **_):
     last_entry = q
     scope_select = None
 
-    def cr(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        b = cr_books.get(b, b)
-        gui.change_area_1_bible_chapter(None, b, c, v)
-
-    def bcv(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        gui.change_area_1_bible_chapter(None, b, c, v)
-    
     def website(event):
         url, *_ = event.args
         ui.navigate.to(url, new_tab=True)
 
-    ui.on('bcv', bcv)
-    ui.on('cr', cr)
     ui.on('website', website)
 
     sql_table = app.storage.user.get('favorite_encyclopedia', 'ISB')

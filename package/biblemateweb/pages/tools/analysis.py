@@ -32,13 +32,6 @@ def book_analysis(gui=None, b=1, q="", **_):
         app.storage.user['tool_book_number'] = event.value
         gui.load_area_2_content(title="Analysis", sync=False)
 
-    # handle bcv events
-    def bcv(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        gui.change_area_1_bible_chapter(None, b, c, v)
-    ui.on('bcv', bcv)
-
     # Summary display
     async def load_analysis(b):
         n = ui.notification("Loading ...", timeout=None, spinner=True)

@@ -97,12 +97,5 @@ class Notepad:
 
 def notepad(gui=None, q='', **_):
 
-    def bcv(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        gui.change_area_1_bible_chapter(None, b, c, v)
-
-    ui.on('bcv', bcv)
-
     notepad = Notepad(q)
     notepad.setup_ui()

@@ -128,21 +128,6 @@ def search_bible_topics(gui=None, q='', **_):
 
     last_entry = q
 
-    def cr(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        b = cr_books.get(b, b)
-        gui.change_area_1_bible_chapter(None, b, c, v)
-
-    def bcv(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        gui.change_area_1_bible_chapter(None, b, c, v)
-
-    ui.on('bcv', bcv)
-    ui.on('cr', cr)
-
-
     # --- Fuzzy Match Dialog ---
     with ui.dialog() as dialog, ui.card().classes('w-full max-w-md'):
         ui.label(f'{get_translation("Bible Topics")}...').classes('text-xl font-bold text-secondary mb-4')

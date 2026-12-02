@@ -214,23 +214,12 @@ def compare_chapter(gui=None, bt=None, b=1, c=1, v=1, area=2, q='', **_):
             with dummy_label:
                 gui.open_verse_context_menu(db_path, vb, vc, vv, False)
 
-    def cr(event):
-        rb, rc, rv, *_ = event.args
-        rb = cr_books.get(rb, rb)
-        gui.change_area_1_bible_chapter(None, rb, rc, rv)
-
-    def bcv(event):
-        rb, rc, rv, *_ = event.args
-        gui.change_area_1_bible_chapter(None, rb, rc, rv)
-
     for event_name in ('lex', 'bdbid', 'bdbeid', 'bdagid', 'halotid', 'chalotid', 'lsjid'):
         ui.on(event_name, lex)
     ui.on('note', note)
     ui.on('luV2', luV2)
     ui.on('wd', wd)
     ui.on('morph', morph)
-    ui.on('bcv', bcv)
-    ui.on('cr', cr)
 
     # Navigation helpers
     def _nav_db():

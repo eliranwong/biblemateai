@@ -86,17 +86,6 @@ def bible_commentary(gui=None, b=1, c=1, v=1, q='', **_):
     client_commentaries = getCommentaryVersionList(app.storage.client["custom"])
     scope_select = None
 
-    def cr(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        b = cr_books.get(b, b)
-        gui.change_area_1_bible_chapter(None, b, c, v)
-
-    def bcv(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        gui.change_area_1_bible_chapter(None, b, c, v)
-    
     def website(event):
         url, *_ = event.args
         ui.navigate.to(url, new_tab=True)
@@ -113,8 +102,6 @@ def bible_commentary(gui=None, b=1, c=1, v=1, q='', **_):
         input_field.value = id
         handle_enter(None)
 
-    ui.on('bcv', bcv)
-    ui.on('cr', cr)
     ui.on('website', website)
     for event_name in ('bdbid', 'bdbeid', 'bdagid', 'halotid', 'chalotid', 'lsjid'):
         ui.on(event_name, bdbid)

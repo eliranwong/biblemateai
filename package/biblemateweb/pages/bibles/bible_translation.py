@@ -110,23 +110,6 @@ def bible_translation(gui=None, b=1, c=1, v=1, area=1, tab1=None, tab2=None, tit
         with dummy_label2:
             gui.open_verse_context_menu(db, b, c, v, (str(v) in verses_with_notes))
 
-    def cr(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        b = cr_books.get(b, b)
-        if app.storage.user["sync"]:
-            gui.change_area_1_bible_chapter(None, b, c, v) if area == 1 else gui.change_area_2_bible_chapter(None, b, c, v)
-        else:
-            gui.change_area_2_bible_chapter(None, b, c, v) if area == 1 else gui.change_area_1_bible_chapter(None, b, c, v)
-
-    def bcv(event):
-        nonlocal gui, area
-        b, c, v, *_ = event.args
-        if app.storage.user["sync"]:
-            gui.change_area_1_bible_chapter(None, b, c, v) if area == 1 else gui.change_area_2_bible_chapter(None, b, c, v)
-        else:
-            gui.change_area_2_bible_chapter(None, b, c, v) if area == 1 else gui.change_area_1_bible_chapter(None, b, c, v)
-
     for event_name in ('lex', 'bdbid', 'bdbeid', 'bdagid', 'halotid', 'chalotid', 'lsjid'):
         ui.on(event_name, lex)
     ui.on('note', note)
@@ -134,8 +117,6 @@ def bible_translation(gui=None, b=1, c=1, v=1, area=1, tab1=None, tab2=None, tit
     ui.on('luV2', luV2)
     ui.on('wd', wd)
     ui.on('morph', morph)
-    ui.on('bcv', bcv)
-    ui.on('cr', cr)
 
     content = getBibleChapter(db, b, c)
 

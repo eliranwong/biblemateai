@@ -123,23 +123,10 @@ def search_bible_dictionaries(gui=None, q='', **_):
 
     last_entry = q
 
-    def cr(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        b = cr_books.get(b, b)
-        gui.change_area_1_bible_chapter(None, b, c, v)
-
-    def bcv(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        gui.change_area_1_bible_chapter(None, b, c, v)
-    
     def website(event):
         url, *_ = event.args
         ui.navigate.to(url, new_tab=True)
 
-    ui.on('bcv', bcv)
-    ui.on('cr', cr)
     ui.on('website', website)
 
     # --- Fuzzy Match Dialog ---

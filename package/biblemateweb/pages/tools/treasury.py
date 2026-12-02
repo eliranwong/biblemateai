@@ -22,14 +22,6 @@ def treasury(gui=None, b=1, c=1, v=1, q='', **_):
     # --- Data: 66 Bible Books & ID Mapping ---
     BIBLE_BOOKS = [BibleBooks.abbrev["eng"][str(i)][0] for i in range(1,67)]
 
-    def cr(event):
-        nonlocal gui
-        b, c, v, *_ = event.args
-        b = cr_books.get(b, b)
-        gui.change_area_1_bible_chapter(None, b, c, v)
-
-    ui.on('cr', cr)
-
     # ----------------------------------------------------------
     # Core: Fetch and Display
     # ----------------------------------------------------------
