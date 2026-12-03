@@ -18,6 +18,8 @@ def get_tooltip_css(dark_mode):
         max-width: 350px;
         max-height: 90%;          /* Limit height */
         overflow-y: auto;           /* Enable vertical scrolling */
+        overflow-wrap: anywhere;
+        word-break: break-word;
         z-index: 10000;
         display: none;
         pointer-events: none; /* Prevent interference initially */

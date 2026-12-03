@@ -343,5 +343,57 @@ def get_original_css(dark_mode):
         margin-right: 5%;
         padding: 5px 10px 5px 10px;
     }}
+
+    /* Prevent long unbreakable lines, <pre>, or table cells from overflowing horizontally */
+    .nicegui-html,
+    .nicegui-markdown,
+    .book-reader,
+    .q-tab-panel .nicegui-html,
+    .q-tab-panel .nicegui-markdown {{
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }}
+    .nicegui-html pp,
+    .book-reader pp {{
+        display: block;
+        margin: 0.45em 0;
+    }}
+    .nicegui-html p,
+    .nicegui-html pp,
+    .nicegui-html li,
+    .nicegui-html blockquote,
+    .nicegui-html h1,
+    .nicegui-html h2,
+    .nicegui-html h3,
+    .nicegui-html h4,
+    .book-reader p,
+    .book-reader pp,
+    .book-reader li,
+    .book-reader blockquote,
+    .nicegui-markdown p,
+    .nicegui-markdown li,
+    .nicegui-markdown blockquote {{
+        max-width: 100%;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }}
+    .nicegui-html pre,
+    .nicegui-markdown pre {{
+        max-width: 100%;
+        overflow-x: auto;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }}
+    .nicegui-html td,
+    .nicegui-html th,
+    .nicegui-markdown td,
+    .nicegui-markdown th {{
+        max-width: 100%;
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }}
 </style>
 """
